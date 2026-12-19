@@ -1,0 +1,7 @@
+# never commit an actual work log — it is a personal record spanning every project
+WORKLOG.md
+!templates/WORKLOG.md
+worklog/
+
+# worked example carries real internal detail (Jira keys, SHAs, branch and env names)
+example-ledger.html
